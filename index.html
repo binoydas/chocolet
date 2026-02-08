@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chocolate Day Surprise 💖</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #8b4513, #2b1404);
+    color: white;
+    overflow: hidden;
+}
+
+/* Page */
+.page {
+    display: none;
+    height: 100vh;
+    width: 100vw;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Glass Card */
+.card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    border-radius: 28px;
+    padding: 30px 25px;
+    text-align: center;
+    max-width: 380px;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.5);
+}
+
+/* Gradient titles */
+h1, h2 {
+    background: linear-gradient(90deg, #ffdde1, #ff9a9e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 15px;
+}
+
+/* Emoji fix */
+.emoji {
+    background: none !important;
+    -webkit-text-fill-color: initial !important;
+    font-size: 1.2em;
+    margin-left: 4px;
+    filter: drop-shadow(0 0 6px rgba(255,182,193,0.9));
+}
+
+/* Promise title fix */
+.promise-title {
+    background: none !important;
+    -webkit-text-fill-color: #ffd1dc !important;
+    text-shadow: 0 0 15px rgba(255,182,193,0.9);
+}
+
+/* Text */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Button */
+button {
+    padding: 14px 35px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    color: #5a2d0c;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(255,182,193,0.8);
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 30px rgba(255,182,193,1);
+}
+
+/* Image */
+img {
+    width: 220px;
+    border-radius: 18px;
+    margin-bottom: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* Chocolate falling */
+.chocolate {
+    position: absolute;
+    top: -40px;
+    font-size: 32px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(120vh) rotate(360deg);
+    }
+}
+
+/* Hearts floating */
+.heart {
+    position: absolute;
+    font-size: 26px;
+    animation: float 5s linear infinite;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(110vh) scale(0.6);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-20vh) scale(1.2);
+        opacity: 0;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    p { font-size: 15px; }
+    img { width: 190px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Page 1 -->
+<div class="page active">
+    <div class="card">
+        <h1>
+            Happy Chocolate Day, Sono
+            <span class="emoji">🍫</span>
+            <span class="emoji">💖</span>
+        </h1>
+        <p>Sono re, tui amar life ar sweetest part 🥺💞</p>
+        <button onclick="nextPage()">Touch me, Sono 🥺👉 <span class="emoji">🍫</span></button>
+    </div>
+</div>
+
+<!-- Page 2 -->
+<div class="page">
+    <div class="card">
+        <h2>
+            Sono
+            <span class="emoji">🥺</span>
+            <span class="emoji">🍫</span>
+        </h2>
+        <p>
+            oo Sono go, tome jano,<br>
+            chocolate jemon mouth-e melt hoy,<br>
+            tomar vlobasha ta amar heart oo<br>
+            thik shei bhabei melt hoy 💓🥺
+        </p>
+        <button onclick="nextPage()">Touch 💕</button>
+    </div>
+</div>
+
+<!-- Page 3 -->
+<div class="page">
+    <div class="card">
+        <h2><span class="emoji">💌</span></h2>
+        <p>
+            Sono,<br><br>
+            Tui sudhu amar girlfriend na 🥺,<br>
+            tui amar favourite chocolate <span class="emoji">🍫</span><br>
+            misti, warm, ar puro addictive 💞
+        </p>
+        <button onclick="nextPage()">Touch 💗</button>
+    </div>
+</div>
+
+<!-- Page 4 -->
+<div class="page">
+    <div class="card">
+        <h2>Small Gift <span class="emoji">🎁</span></h2>
+        <img src="https://images.unsplash.com/photo-1511381939415-e44015466834" alt="Chocolates and Rose">
+        <p>
+            Ei chocolates gulo tomar jonno, Sono 🍫💝<br>
+            kintu amar heart ta shobshomoy sudhu tomar 💖
+        </p>
+        <button onclick="nextPage()">Touch 💞</button>
+    </div>
+</div>
+
+<!-- Final Page -->
+<div class="page">
+    <div class="card">
+        <h2 class="promise-title">
+            <span class="emoji">💕</span>
+           
+            <span class="emoji"> 🤞 🤞</span>
+            <span class="emoji">💕</span>
+        </h2>
+        <p>
+            Ami tomake promise kori, Sono 🤞💖<br>
+            next time ami tomake anek bhalo chocolate khowamo 🍫😍<br><br>
+            Ami tomake khub vlobashi, Sono 🥺💞<br>
+            tui amar Sono mono 🤍
+        </p>
+        <button>Tor – Cutie Pie 💖🐻</button>
+    </div>
+</div>
+
+<script>
+let currentPage = 0;
+const pages = document.querySelectorAll('.page');
+
+function nextPage() {
+    pages[currentPage].classList.remove('active');
+    currentPage++;
+    pages[currentPage].classList.add('active');
+}
+
+/* Chocolates */
+function createChocolate() {
+    const choco = document.createElement('div');
+    choco.className = 'chocolate';
+    choco.innerHTML = '🍫';
+    choco.style.left = Math.random() * 100 + 'vw';
+    choco.style.animationDuration = (3 + Math.random() * 3) + 's';
+    document.body.appendChild(choco);
+    setTimeout(() => choco.remove(), 6000);
+}
+setInterval(createChocolate, 500);
+
+/* Hearts */
+function createHeart() {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.innerHTML = '💖';
+    heart.style.left = Math.random() * 100 + 'vw';
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 5000);
+}
+setInterval(createHeart, 700);
+</script>
+
+</body>
+</html>
